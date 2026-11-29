@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./banner-retrospectiva.png" alt="Portfólio Retrospectiva Banner" width="100%" />
+<img src="./banner-retrospectiva.gif" alt="Portfólio Retrospectiva - Rafael Tozato" width="100%" />
+
+</div>
 
 # 🚀 Portfólio Retrospectiva | Da Bancada à Engenharia 4.0
 
