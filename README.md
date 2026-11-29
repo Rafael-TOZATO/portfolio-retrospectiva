@@ -6,19 +6,17 @@
 
 # 🚀 Portfólio Retrospectiva | Da Bancada à Engenharia 4.0
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-FF6584?style=for-the-badge&logo=n8n&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://github.com/Rafael-TOZATO)
-[![Security Scan](https://img.shields.io/badge/CodeQL-Passed-brightgreen?style=flat-square&logo=githubactions)](https://github.com/Rafael-TOZATO)
-[![Quality Standard](https://img.shields.io/badge/ISO%209001-Compliant-blue?style=flat-square)](https://github.com/Rafael-TOZATO)
-[![Lean Six Sigma](https://img.shields.io/badge/Lean_Six_Sigma-Green_Belt-emerald?style=flat-square)](https://github.com/Rafael-TOZATO)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Power%20BI-EAB308?style=for-the-badge&logo=powerbi&logoColor=111827" alt="Power BI">
+  <img src="https://img.shields.io/badge/Java-D97706?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/n8n-E11D48?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Docker-0284C7?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-1E293B?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/CodeQL-SAST-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL">
+  <img src="https://img.shields.io/badge/License-MIT-334155?style=for-the-badge" alt="Licença MIT">
+</p>
 
 ## 📌 Sobre o Repositório
 
@@ -48,7 +46,7 @@ A publicação no LinkedIn faz uma travessia completa sobre as entregas do ecoss
 6. **Java & Padrões GoF:** Código limpo, reutilizável e escalável.
 7. **Governança 4.0:** Consolidado de mais de 18 certificações oficiais (760 horas de estudo).
 
-## Governança 4.0 — Segurança e Qualidade
+## 🛡️ Governança 4.0 — Segurança e Qualidade
 
 Este repositório adota controles automatizados de Governança 4.0 para assegurar integridade dos artefatos e do código, rastreabilidade das alterações, gestão de dependências e prevenção de exposição de credenciais. Os controles são aplicados conforme a natureza técnica e os componentes efetivamente mantidos no projeto.
 
@@ -70,11 +68,18 @@ O repositório mantém controles de Governança 4.0 para assegurar integridade d
 
 <div align="center">
 
-[![Quality Gate](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/portfolio-retrospectiva/quality-gate.yml?branch=main&label=Quality%20Gate)](https://github.com/Rafael-TOZATO/portfolio-retrospectiva/actions/workflows/quality-gate.yml)
-[![Gitleaks](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/portfolio-retrospectiva/gitleaks.yml?branch=main&label=Gitleaks)](https://github.com/Rafael-TOZATO/portfolio-retrospectiva/actions/workflows/gitleaks.yml)
-[![CodeQL](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/portfolio-retrospectiva/codeql.yml?branch=main&label=CodeQL)](https://github.com/Rafael-TOZATO/portfolio-retrospectiva/actions/workflows/codeql.yml)
+[![Quality Gate](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/portfolio-retrospectiva/quality-gate.yml?branch=main&label=Quality%20Gate&style=for-the-badge)](https://github.com/Rafael-TOZATO/portfolio-retrospectiva/actions/workflows/quality-gate.yml)
+[![Gitleaks](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/portfolio-retrospectiva/gitleaks.yml?branch=main&label=Gitleaks&style=for-the-badge)](https://github.com/Rafael-TOZATO/portfolio-retrospectiva/actions/workflows/gitleaks.yml)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/Rafael-TOZATO/portfolio-retrospectiva/codeql.yml?branch=main&label=CodeQL&style=for-the-badge)](https://github.com/Rafael-TOZATO/portfolio-retrospectiva/actions/workflows/codeql.yml)
 
 </div>
+
+---
+
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
@@ -100,3 +105,4 @@ O repositório mantém controles de Governança 4.0 para assegurar integridade d
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
